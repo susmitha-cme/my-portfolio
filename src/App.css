@@ -1,0 +1,36 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+main {
+  width: 100%;
+}
+
+.footer {
+  padding: 30px 10%;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer p,
+.footer a {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.footer a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

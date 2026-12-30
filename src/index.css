@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --accent-bg: rgba(121, 80, 242, 0.10);
+  --accent-shadow: rgba(121, 80, 242, 0.25);
+
+  --bg: #f8f9fc;
+  --surface: #ffffff;
+  --text: #171a2b;
+  --text-muted: #6b7280;
+  --accent: #7950f2;
+  --accent-hover: #6438df;
+  --border: #e5e7eb;
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #141b2d;
+  --text: #f3f4f6;
+  --text-muted: #a1a1aa;
+  --accent-bg: rgba(167, 139, 250, 0.15);
+  --accent-shadow: rgba(167, 139, 250, 0.20);
+  --accent: #a78bfa;
+  --accent-hover: #c4b5fd;
+  --border: #293247;
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
